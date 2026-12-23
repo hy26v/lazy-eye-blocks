@@ -1,0 +1,9 @@
+# The tools you need to work on this repository. .tooling/check.sh reads this file.
+#   level    required or optional, with :mac or :linux when only that system needs the tool
+#   version  - for any, 1.2 for 1.2 or newer, =1.2 for exactly 1.2, or the file that pins the version
+#   install  a line "install <tool> <command>" replaces the install command of check.sh
+
+# level       tool   version  why
+required      node   -        install and webpack build
+optional:mac  swift  5        macOS app
+optional      rsync  -        macOS build on another machine
